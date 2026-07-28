@@ -1,0 +1,7 @@
+.claude/
+node_modules/
+fotos e videos melhors/
+SaveClip.App_*.mp4
+*.log
+.DS_Store
+Thumbs.db

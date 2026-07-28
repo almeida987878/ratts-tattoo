@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ratts Tattoo · Dandara M — Tatuagens Autorais em São Paulo</title>
+<meta name="description" content="Ratts Tattoo, estúdio autoral de Dandara M em São Paulo. Tatuagens em Black and Grey, Fine Line e trabalhos delicados, criadas para transformar sentimentos em arte na pele.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Marcellus&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo">Ratts <span>Tattoo</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#portfolio" class="nav-link">Portfólio</a>
+      <a href="#sobre" class="nav-link">Sobre Dandara</a>
+      <a href="#experiencia" class="nav-link">Experiência</a>
+      <a href="#contato" class="btn btn-gradient btn-sm">Agendar sessão</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <video
+      class="hero-video"
+      id="heroVideo"
+      autoplay muted loop playsinline
+      poster="assets/img/site/hero-fallback.jpg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <img class="hero-fallback-img" id="heroFallbackImg" src="assets/img/site/hero-fallback.jpg" alt="Tatuagem autoral Black and Grey de onça com borboletas, Ratts Tattoo">
+    <div class="hero-overlay"></div>
+    <div class="hero-glow hero-glow-a"></div>
+    <div class="hero-glow hero-glow-b"></div>
+  </div>
+
+  <div class="hero-content reveal-up">
+    <p class="eyebrow">Ratts Tattoo · Dandara M</p>
+    <h1 class="hero-title">Arte que carrega<br>sua <em>essência</em>.</h1>
+    <p class="hero-sub">Tatuagens autorais por Dandara M, criadas para transformar sentimentos, histórias e identidade em arte na pele.</p>
+    <div class="hero-actions">
+      <a href="#contato" class="btn btn-gradient">Criar meu projeto</a>
+      <a href="#portfolio" class="btn btn-ghost">Ver portfólio</a>
+    </div>
+  </div>
+
+  <a href="#sobre" class="scroll-cue" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- ===== SOBRE DANDARA ===== -->
+<section class="about" id="sobre">
+  <div class="about-inner">
+    <div class="about-media reveal-up">
+      <div class="about-frame">
+        <img src="assets/img/site/dandara-working.jpg" alt="Dandara M tatuando em seu estúdio, Ratts Tattoo">
+      </div>
+      <div class="about-frame-glow"></div>
+    </div>
+
+    <div class="about-copy reveal-up">
+      <p class="eyebrow">Sobre a artista</p>
+      <h2 class="section-title">Dandara M</h2>
+      <p class="lede">Cada traço nasce de uma conversa. Dandara é tatuadora autoral, especializada em <strong>Black and Grey</strong>, <strong>Fine Line</strong> e trabalhos delicados — um olhar sensível para transformar memórias, flores, mulheres e criaturas místicas em peças únicas de pele.</p>
+      <p>Formada na prática, na escuta e na obsessão por detalhe, ela desenha cada projeto sob medida: nada de flash genérico, nada de repetição. O processo é intimista, quase ritual — do primeiro esboço à última sessão, a ideia é sempre a mesma: entregar uma arte que só poderia existir em você.</p>
+      <p>No estúdio Ratts Tattoo, referências viram desenho autoral, e desenho autoral vira história permanente.</p>
+      <div class="about-stats">
+        <div class="stat"><span class="stat-num">300+</span><span class="stat-label">projetos autorais</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">desenhos exclusivos</span></div>
+        <div class="stat"><span class="stat-num">5★</span><span class="stat-label">atendimento intimista</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section class="portfolio" id="portfolio">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Trabalhos</p>
+    <h2 class="section-title">Portfólio</h2>
+    <p class="lede">Uma seleção de peças autorais — cada uma nascida de uma história diferente.</p>
+  </div>
+
+  <div class="filters reveal-up" id="filters">
+    <button class="filter-btn is-active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="bg">Black &amp; Grey</button>
+    <button class="filter-btn" data-filter="fl">Fine Line</button>
+    <button class="filter-btn" data-filter="de">Delicadas</button>
+    <button class="filter-btn" data-filter="au">Projetos Autorais</button>
+  </div>
+
+  <div class="masonry" id="masonry">
+    <!-- items injected identically in markup for no-js resilience -->
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-01-anjo.jpg" alt="Tatuagem Black and Grey de anjo e pomba no braço"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-02-onca.jpg" alt="Tatuagem Black and Grey de onça e flores no ombro"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-03-coruja.jpg" alt="Tatuagem Black and Grey de coruja no pescoço"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-01-momentomori.jpg" alt="Projeto autoral Momento Mori com adaga e asas na nuca"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="de"><img loading="lazy" src="assets/img/portfolio/de-01-relogio.jpg" alt="Tatuagem delicada de relógio e rosas no antebraço"><figcaption><span class="cat-tag">Delicada</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-02-silencio.jpg" alt="Projeto autoral de retrato feminino em silêncio"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-04-lobo.jpg" alt="Tatuagem Black and Grey de lobo uivando para a lua"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-03-dualidade.jpg" alt="Projeto autoral conceitual de dualidade feminina"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-05-onca-flor.jpg" alt="Tatuagem Black and Grey de onça com flores e borboletas"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-04-apolo.jpg" alt="Projeto autoral de busto clássico no peito"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-05-onca-borboleta.jpg" alt="Projeto autoral de onça com borboletas roxas"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-06-leao-mulher.jpg" alt="Projeto autoral de fusão entre rosto feminino e leão"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-06-leao.jpg" alt="Tatuagem Black and Grey de leão rugindo no ombro"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-07-onca-quadril.jpg" alt="Tatuagem Black and Grey de onça com flores no quadril"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-08-leao-retrato.jpg" alt="Tatuagem Black and Grey retrato de leão no antebraço"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-07-bastet.jpg" alt="Projeto autoral da deusa egípcia Bastet"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-09-coruja-asas.jpg" alt="Tatuagem Black and Grey de coruja de asas abertas no braço"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="fl"><img loading="lazy" src="assets/img/portfolio/fl-01-mao.jpg" alt="Tatuagem fine line abstrata na mão"><figcaption><span class="cat-tag">Fine Line</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-10-leao-face.jpg" alt="Tatuagem Black and Grey retrato de leão realista"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-11-samurai.jpg" alt="Tatuagem Black and Grey de samurai no braço"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+    <figure class="m-item" data-cat="de"><img loading="lazy" src="assets/img/portfolio/de-02-onca-margarida.jpg" alt="Tatuagem delicada de onça com margaridas na coxa"><figcaption><span class="cat-tag">Delicada</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-08-dragao.jpg" alt="Projeto autoral de dragão nas costas"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="au"><img loading="lazy" src="assets/img/portfolio/au-09-samurai-cor.jpg" alt="Projeto autoral de samurai com nuvens no braço"><figcaption><span class="cat-tag">Projeto Autoral</span></figcaption></figure>
+    <figure class="m-item" data-cat="bg"><img loading="lazy" src="assets/img/portfolio/bg-12-gueixa.jpg" alt="Tatuagem Black and Grey retrato de gueixa"><figcaption><span class="cat-tag">Black &amp; Grey</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- ===== EXPERIÊNCIA ===== -->
+<section class="experience" id="experiencia">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Como funciona</p>
+    <h2 class="section-title">A experiência Ratts Tattoo</h2>
+    <p class="lede">Do primeiro contato à cicatrização, um processo pensado para transformar sua ideia em arte com cuidado e intenção.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step reveal-up">
+      <span class="step-num">01</span>
+      <h3>Sua ideia e referência</h3>
+      <p>Conversamos sobre a história por trás do desejo: referências visuais, sentimentos, o lugar do corpo onde a arte vai viver.</p>
+    </div>
+    <div class="step reveal-up">
+      <span class="step-num">02</span>
+      <h3>Criação do desenho autoral</h3>
+      <p>Dandara desenvolve um traço exclusivo para você — nada replicado, nada genérico. A peça nasce sob medida.</p>
+    </div>
+    <div class="step reveal-up">
+      <span class="step-num">03</span>
+      <h3>Sessão e acompanhamento</h3>
+      <p>Ambiente intimista, técnica precisa e acompanhamento próximo até a cicatrização completa da sua nova pele.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="cta-final" id="contato">
+  <div class="cta-media">
+    <img src="assets/img/site/cta-bg.jpg" alt="Tatuagem autoral de dragão, Ratts Tattoo">
+    <div class="cta-overlay"></div>
+  </div>
+  <div class="cta-content reveal-up">
+    <h2 class="cta-title">Sua pele também pode<br>contar uma história.</h2>
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20conversa%20sobre%20uma%20tatuagem%20com%20a%20Dandara%20%E2%9C%A8" target="_blank" rel="noopener" class="btn btn-gradient btn-lg">Agendar uma conversa</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#top" class="logo footer-logo">Ratts <span>Tattoo</span></a>
+    <p class="footer-line">Ratts Tattoo · Dandara M</p>
+    <p class="footer-line">Rua João Clímaco, São Paulo – SP</p>
+    <p class="footer-line">Atendimento com hora marcada</p>
+    <a href="https://instagram.com/rattstattoo" target="_blank" rel="noopener" class="footer-insta">@rattstattoo</a>
+    <p class="footer-copy">© <span id="year"></span> Ratts Tattoo. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">&times;</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
